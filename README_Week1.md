@@ -17,4 +17,4 @@ This repository contains beginner Python programs for the Week 1 assignment.
 Open the notebook in Google Colab and run all code cells.
 
 Official Python tutorial: https://docs.python.org/3/tutorial/introduction.html
-Google Colab: https://colab.research.google.com/
+Google Colab: https://colab.research.google.com/drive/1nx6sRLrjq1Gkugp6BOu0CJXWvxaKqrg4?usp=sharing
